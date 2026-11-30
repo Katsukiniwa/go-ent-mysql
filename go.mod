@@ -1,10 +1,10 @@
 module github.com/katsukiniwa/go-ent-mysql/product
 
-go 1.24.0
+go 1.25.0
 
 require (
 	entgo.io/ent v0.14.6
-	github.com/go-sql-driver/mysql v1.10.2
+	github.com/go-sql-driver/mysql v1.11.0
 	github.com/golangci/golangci-lint v1.64.8
 )
 
